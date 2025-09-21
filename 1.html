@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hotel Management System</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Hotel Management System</h1>
+
+        <div class="form-section" id="book-room-section">
+            <h2>Book Room</h2>
+            <form id="bookRoomForm">
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="fullName" required />
+
+                <label for="contactNumber">Contact Number:</label>
+                <input type="text" id="contactNumber" name="contactNumber" required />
+
+                <label for="emailAddress">Email Address:</label>
+                <input type="email" id="emailAddress" name="emailAddress" required />
+
+                <label for="idProof">ID Proof / Passport:</label>
+                <input type="text" id="idProof" name="idProof" required />
+
+                <label for="checkInDate">Check-in Date:</label>
+                <input type="date" id="checkInDate" name="checkInDate" required />
+
+                <label for="checkInTime">Check-in Time:</label>
+                <input type="time" id="checkInTime" name="checkInTime" required />
+
+                <label for="checkOutDate">Check-out Date:</label>
+                <input type="date" id="checkOutDate" name="checkOutDate" required />
+
+                <label for="checkOutTime">Check-out Time:</label>
+                <input type="time" id="checkOutTime" name="checkOutTime" required />
+
+                <label for="numberOfNights">Number of Nights:</label>
+                <input type="number" id="numberOfNights" name="numberOfNights" min="1" required />
+
+                <label for="adults">Number of Adults:</label>
+                <input type="number" id="adults" name="adults" min="1" required />
+
+                <label for="children">Number of Children:</label>
+                <input type="number" id="children" name="children" min="0" value="0" />
+
+                <label for="roomType">Room Type:</label>
+                <select id="roomType" name="roomType" required>
+                    <option value="">Select Room Type</option>
+                    <option value="Single">Single</option>
+                    <option value="Double">Double</option>
+                    <option value="Suite">Suite</option>
+                    <option value="Deluxe">Deluxe</option>
+                </select>
+
+                <label for="paymentMethod">Payment Method:</label>
+                <select id="paymentMethod" name="paymentMethod" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="Credit/Debit Card">Credit/Debit Card</option>
+                    <option value="Online Wallet">Online Wallet</option>
+                    <option value="Cash at Hotel">Cash at Hotel</option>
+                </select>
+
+                <label for="advanceDeposit">Advance Deposit ($):</label>
+                <input type="number" id="advanceDeposit" name="advanceDeposit" min="0" value="0" />
+
+                <label for="billingAddress">Billing Address:</label>
+                <input type="text" id="billingAddress" name="billingAddress" />
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox" id="earlyCheckIn" name="earlyCheckIn" /> Early Check-in</label>
+                    <label><input type="checkbox" id="lateCheckOut" name="lateCheckOut" /> Late Check-out</label>
+                    <label><input type="checkbox" id="accessibilityRequirements" name="accessibilityRequirements" /> Accessibility Requirements</label>
+                    <label><input type="checkbox" id="extraBed" name="extraBed" /> Extra Bed</label>
+                    <label><input type="checkbox" id="babyCot" name="babyCot" /> Baby Cot</label>
+                </div>
+
+                <label for="mealPreference">Meal Preference:</label>
+                <select id="mealPreference" name="mealPreference">
+                    <option value="Veg">Vegetarian</option>
+                    <option value="Non-Veg">Non-Vegetarian</option>
+                </select>
+
+                <button type="submit">Book Room</button>
+            </form>
+            <div id="bookingResult" class="result"></div>
+        </div>
+
+        <div class="form-section" id="cancel-reservation-section">
+            <h2>Cancel Reservation</h2>
+            <form id="cancelReservationForm">
+                <label for="reservationID">Reservation ID:</label>
+                <input type="number" id="reservationID" name="reservationID" required />
+                <button type="submit">Cancel Reservation</button>
+            </form>
+            <div id="cancelResult" class="result"></div>
+        </div>
+
+        <div class="info-section">
+            <button id="viewReservationsBtn">View Reservations</button>
+            <button id="checkAvailabilityBtn">Check Room Availability</button>
+            <button id="viewRevenueBtn">View Total Revenue</button>
+        </div>
+
+        <div id="output" class="output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
