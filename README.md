@@ -5,7 +5,7 @@ This project connects a C++ hotel management backend with a web frontend using R
 ## Project Structure
 
 ```
-cpp_ project/
+HotelManagementSystem/
 ├── server.cpp          # Main C++ REST API server
 ├── 1.html             # Frontend HTML interface
 ├── styles.css         # CSS styling
@@ -79,7 +79,7 @@ The original `server.cpp` requires proper HTTP and JSON libraries. For a working
 
 ```bash
 # Navigate to the project directory
-cd cpp_ project
+cd HotelManagementSystem
 
 # Create build directory
 mkdir build
